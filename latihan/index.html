@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Happy Birthday</title>
+
+        <style>
+            body {
+                background: #ffe4ef;
+                font-family: Arial;
+                text-align: center;
+                padding: 40px 15px;
+                color: #9d174d;
+            }
+
+            .card {
+                background: white;
+                max-width: 500px;
+                margin: auto;
+                padding: 30px 20px;
+                border-radius: 20px;
+                box-shadow: 0 5px 20px #e9a8c2;
+            }
+
+            h1 {
+                color: #db2777;
+            }
+
+            .cake {
+                font-size: 75px;
+                margin: 20px;
+            }
+
+            p {
+                line-height: 1.7;
+            }
+
+            button {
+                background: #ec4899;
+                color: white;
+                border: none;
+                padding: 13px 22px;
+                border-radius: 25px;
+                font-size: 16px;
+                cursor: pointer;
+            }
+
+            button:hover {
+                background: #be185d;
+            }
+
+            #pesan {
+                display: none;
+                margin-top: 25px;
+                line-height: 1.8;
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <div class="card">
+            <h1>Happy Birthday!</h1>
+            <h2>For My Favorite Person </h2>
+            <div class="cake"></div>
+            <h2>Selamat Ulang Tahun</h2>
+
+            <p>
+               Selamat Ulang Tahun yaa maap telat hehehe cihuy.
+            </p>
+
+            <h2>Semangat Sidangnya!</h2>
+
+            <p> Maap ya telat, baru hari ini aku bikin ini hehe.
+                Oh iya semoga sidang nya lancar yaa.
+            </p>
+
+            <button onclick="bukaPesan()">
+                Buka Pesan Spesial
+            </button>
+
+            <div id="pesan">
+                <h2>Untuk Kamu</h2>
+
+                <p>
+                    Happy Birthday!
+                    Semoga panjang umur, sehat selalu.
+                </p>
+
+                <p>
+                    Semangat untuk sidangnya, ya!
+                    jangan terlalu banyak khawatir.
+
+                    jangan banyak pikiran yaa, minum air putih yang banyak,
+                    makan yang enak.
+
+                    sekali lagi maap aku gabisa dateng pas kamu sidang.
+                </p>
+                <p>
+                    bentar lagi udah mau akhir tahun ayo ketemuaannn
+                </p>
+                <h2>Love You</h2>
+
+            </div>
+        </div>
+
+        <script>
+            function bukaPesan() {
+                document.getElementById("pesan").style.display ="block";
+            }
+        </script>
+    </body>
+</html>
